@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R & Co</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Reset & base styles */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Montserrat', sans-serif; color: #333; line-height: 1.6; }
+        a { text-decoration: none; color: inherit; }
+
+        /* Brand colors */
+        :root {
+            --primary-color: #0077b6;
+            --secondary-color: #023e8a;
+            --accent-color: #00b4d8;
+            --light-color: #f4f4f4;
+            --dark-color: #1a1a1a;
+        }
+
+        /* Header */
+        header { background-color: var(--dark-color); color: #fff; padding: 20px 0; position: sticky; top: 0; z-index: 100; }
+        .container { width: 90%; max-width: 1200px; margin: auto; }
+        nav { display: flex; justify-content: space-between; align-items: center; }
+        nav .logo { font-size: 1.8rem; font-weight: 700; letter-spacing: 2px; color: var(--accent-color); }
+        nav ul { display: flex; list-style: none; gap: 25px; }
+        nav ul li a { color: #fff; font-weight: 500; transition: 0.3s; }
+        nav ul li a:hover { color: var(--accent-color); }
+
+        /* Hero Section */
+        .hero { display: flex; align-items: center; justify-content: center; height: 90vh; background: url('https://images.unsplash.com/photo-1581091215367-5c19a44c9e15?auto=format&fit=crop&w=1400&q=80') no-repeat center/cover; color: #fff; text-align: center; }
+        .hero h1 { font-size: 3rem; margin-bottom: 20px; text-shadow: 2px 2px 6px rgba(0,0,0,0.6); }
+        .hero p { font-size: 1.2rem; margin-bottom: 30px; text-shadow: 1px 1px 4px rgba(0,0,0,0.5); }
+        .hero .btn { background: var(--accent-color); color: #fff; padding: 12px 25px; border-radius: 5px; font-weight: 700; transition: 0.3s; }
+        .hero .btn:hover { background: var(--primary-color); }
+
+        /* Sections */
+        section { padding: 60px 0; }
+        section h2 { text-align: center; font-size: 2.2rem; margin-bottom: 40px; color: var(--secondary-color); }
+        .services, .portfolio { display: flex; flex-wrap: wrap; gap: 30px; justify-content: center; }
+        .card { background: var(--light-color); padding: 25px; border-radius: 8px; width: 300px; text-align: center; transition: 0.3s; box-shadow: 0 4px 10px rgba(0,0,0,0.05);}
+        .card:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(0,0,0,0.15); }
+
+        /* Contact Form */
+        .contact-form { max-width: 600px; margin: auto; }
+        .contact-form input, .contact-form textarea { width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px; }
+        .contact-form button { background: var(--accent-color); color: #fff; padding: 12px 25px; border: none; border-radius: 5px; font-weight: 700; cursor: pointer; transition: 0.3s; }
+        .contact-form button:hover { background: var(--primary-color); }
+
+        /* Footer */
+        footer { background: var(--dark-color); color: #fff; text-align: center; padding: 20px 0; margin-top: 40px; }
+        footer p { font-size: 0.9rem; }
+
+        /* Responsive */
+        @media(max-width:768px){
+            nav ul { flex-direction: column; gap: 15px; margin-top: 10px; }
+            .hero h1 { font-size: 2.2rem; }
+            .hero p { font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">R & Co</div>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div>
+            <h1>R & Co</h1>
+            <p>Driving Innovation, Delivering Results</p>
+            <a href="#contact" class="btn">Get in Touch</a>
+        </div>
+    </section>
+
+    <!-- About Us -->
+    <section id="about">
+        <div class="container">
+            <h2>About Us</h2>
+            <p style="text-align:center; max-width:800px; margin:auto;">
+                R & Co is a multi-service company specializing in technology, marketing, third-party logistics, logo design, and printing. We deliver innovative solutions with professionalism, precision, and excellence, helping businesses grow and succeed.
+            </p>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="services">
+                <div class="card">
+                    <h3>Technology Solutions</h3>
+                    <p>Innovative tech solutions to optimize your business operations.</p>
+                </div>
+                <div class="card">
+                    <h3>Marketing Strategy</h3>
+                    <p>Effective campaigns designed to elevate your brand presence.</p>
+                </div>
+                <div class="card">
+                    <h3>Third-Party Logistics</h3>
+                    <p>Reliable logistics services ensuring timely and efficient delivery.</p>
+                </div>
+                <div class="card">
+                    <h3>Logo & Graphic Design</h3>
+                    <p>Creative designs that give your brand a professional identity.</p>
+                </div>
+                <div class="card">
+                    <h3>Printing Services</h3>
+                    <p>High-quality printing for marketing materials, products, and promotions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio">
+        <div class="container">
+            <h2>Our Portfolio</h2>
+            <div class="portfolio">
+                <div class="card"><h3>Project Alpha</h3><p>Technology integration for a growing startup.</p></div>
+                <div class="card"><h3>Project Beta</h3><p>Marketing campaign for a regional brand.</p></div>
+                <div class="card"><h3>Project Gamma</h3><p>Logo and branding design for a new business.</p></div>
+                <div class="card"><h3>Project Delta</h3><p>Efficient logistics solution for a retail chain.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 R & Co. All rights reserved. Designed with 💼 for professional brands.</p>
+    </footer>
+
+</body>
+</html>
